@@ -1,57 +1,45 @@
-# 🛍️ Ecommerce Web Design
+# 🛍️ Ecommerce Web Design  
 
-An ecommerce website design inspired by the provided Figma UI.  
-This project contains HTML, CSS, and JS files for a modern, responsive online shopping experience.
+An ecommerce website design inspired by the provided Figma UI. This project was developed as part of my **Frontend Development Internship at Developer Hub**. It contains HTML, CSS, and JavaScript files for a modern, responsive online shopping experience.  
 
----
+## 📌 Project Overview  
 
- ## 📌Project Overview
- 
-This project is built based on a Figma community design.  
-It includes 5 main HTML pages with a responsive layout and reusable components.  
-Perfect for beginners learning frontend development and for portfolio showcase.
+This project is built based on a Figma community design. It includes five main HTML pages with a responsive layout and reusable components. It is suitable for beginners learning frontend development and for portfolio showcase.  
 
-- Built 5 pages:  
-  - Home (`index.html`)  
-  - Category (`category.html`)  
-  - Products Listing (`products.html`)  
-  - Product Details (`product-details.html`)  
-  - Cart (`cart.html`)
+The website is now optimized for both **desktop and mobile devices**. Initially, the focus was on desktop view, but in this task media queries were implemented to make the layout responsive across all screen sizes.  
 
-- Focused on **desktop responsiveness** targeting screen widths **1024px and above**.  
-- Mobile devices show an alert message indicating desktop-only support.  
-- Layout uses **CSS Grid** and **Flexbox** for modern, clean design.  
-- Hover effects and animations added to enhance user experience.  
-- Images were downloaded from the Figma design, optimized without quality loss (PNG/JPG).  
-- Fonts imported from **Google Fonts** (Inter, Nunito, Poppins, Rubik) using CSS `@import`.  
-- Icons loaded via **Font Awesome CDN** and used in HTML elements.  
-- JavaScript handles navigation toggle, cart functionality, and UI animations.  
-- No external CSS or JS frameworks/libraries used.  
+**Pages included:**  
+- Home (index.html)  
+- Category (category.html)  
+- Products Listing (products.html)  
+- Product Details (product-details.html)  
+- Cart (cart.html)  
 
----
+The layout uses CSS Grid and Flexbox for a clean design. Hover effects and animations improve the user experience. Images were optimized for web without quality loss. Fonts are imported from Google Fonts, and icons are included via Font Awesome CDN. JavaScript handles navigation toggle, cart functionality, and UI animations. No external CSS or JS frameworks/libraries were used.  
+
+## 📱 Task 2 – Mobile Responsive Design  
+
+In this task, mobile responsiveness was added by using **CSS media queries**. The design now adapts to mobile and tablet devices with:  
+- Responsive navigation menu  
+- Scalable typography and images  
+- Layout adjustments for smaller screens  
+
+This ensures a consistent shopping experience across desktop, tablet, and mobile devices.  
+
 
 ## 🎨 Design Reference
 - **Figma Design Link:** [View on Figma](https://www.figma.com/design/8Igr4IzlG1bE1ko7gOyNQP/Ecommerce-Web-Design--Community-?node-id=1-568&t=3umbBaxb1vtydTgy-0)  
 - This design was used as the main reference for the HTML/CSS development.
 
----
-
-## 🌐 Live Demo  
-🚀 **Live Project:** [E-commerce Frontend Clone](https://obaidu11ah.github.io/ecommerce-frontend-clone/)  
-💻 *Note: This project is optimized for desktop view only.*
-
-
-## Tech Stack
+## 💻 Tech Stack  
 
 - HTML5  
-- CSS3 (Flexbox & Grid)  
+- CSS3 (Flexbox, Grid, Media Queries)  
 - Vanilla JavaScript  
-- Google Fonts (via CSS import)  
-- Font Awesome icons (via CDN)  
+- Google Fonts  
+- Font Awesome Icons  
 
----
-
-## Folder Structure
+## 📂 Folder Structure  
 
 ```plaintext
 ecommerce-frontend-design/
